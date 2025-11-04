@@ -1,6 +1,17 @@
 import React from "react";
 import { Card } from "@/components/ui/card";
 import { useLanguage } from "@/contexts/LanguageContext";
+import schafferEquipment from "@/assets/compact-loader-nav.jpg";
+import strautmannEquipment from "@/assets/cereal-equipment.jpg";
+import teagleEquipment from "@/assets/hay-equipment.jpg";
+import kotteEquipment from "@/assets/construction-equipment.jpg";
+import chiodiEquipment from "@/assets/multiuse-loader.jpg";
+import goweilEquipment from "@/assets/equipment-showcase.jpg";
+import stpEquipment from "@/assets/farmtech-background.jpg";
+import tehnosEquipment from "@/assets/services-maintenance.jpg";
+import tuchelEquipment from "@/assets/wheel-loader-nav.jpg";
+import mcconnelEquipment from "@/assets/hero-farming-equipment.jpg";
+import murskaEquipment from "@/assets/telescopic-loader-nav.jpg";
 
 interface Brand {
   name: string;
@@ -21,7 +32,7 @@ const BrandGrid = () => {
       badgeColor: "bg-[#c62828] hover:bg-[#b71c1c]",
       link: "https://www.schaeffer.de/",
       image: "https://di9mr54a05a64.cloudfront.net/api-dlgservice.expoplatform.com/image/MTcxNTYxODI0MjY2NDI0MWMyZWUyOTI=.png",
-      equipmentImage: "https://images.unsplash.com/photo-1581092160562-40aa08e78837?w=800&q=80",
+      equipmentImage: schafferEquipment,
     },
     {
       name: "Strautmann",
@@ -29,7 +40,7 @@ const BrandGrid = () => {
       badgeColor: "bg-[#2e7d32] hover:bg-[#1b5e20]",
       link: "https://strautmann.com/",
       image: "https://www.strautmann.com/sites/default/files/styles/16_9/public/2021-12/logo_strautmann_-_strautmann_gelb_-_gruen_8_5_2.jpg?itok=kkb70yXK",
-      equipmentImage: "https://images.unsplash.com/photo-1625246333195-78d9c38ad449?w=800&q=80"
+      equipmentImage: strautmannEquipment
     },
     {
       name: "Teagle",
@@ -37,7 +48,7 @@ const BrandGrid = () => {
       badgeColor: "bg-[#c62828] hover:bg-[#b71c1c]",
       link: "https://www.teagle.co.uk/en-us",
       image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRXQ9tcB-OQuOtbjIx9WbWXpEqmSgcRAOvJrQ&s",
-      equipmentImage: "https://images.unsplash.com/photo-1574943320219-553eb213f72d?w=800&q=80"
+      equipmentImage: teagleEquipment
     },
     {
       name: "Kotte Garant",
@@ -45,7 +56,7 @@ const BrandGrid = () => {
       badgeColor: "bg-[#1565c0] hover:bg-[#0d47a1]",
       link: "https://www.garant-kotte.de/",
       image: "https://www.continentalsoiltechnology.com/wp-content/uploads/2015/03/Logo_garant_CMYK.gif",
-      equipmentImage: "https://images.unsplash.com/photo-1464226184884-fa280b87c399?w=800&q=80"
+      equipmentImage: kotteEquipment
     },
     {
       name: "Chiodi",
@@ -53,7 +64,7 @@ const BrandGrid = () => {
       badgeColor: "bg-[#212121] hover:bg-[#000000]",
       link: "https://chioda-italy.com/",
       image: "https://chioda-italy.com/wp-content/uploads/2023/10/chioda-italy-logo-new.png",
-      equipmentImage: "https://images.unsplash.com/photo-1581092918056-0c4c3acd3789?w=800&q=80"
+      equipmentImage: chiodiEquipment
     },
     {
       name: "Goweil",
@@ -61,7 +72,7 @@ const BrandGrid = () => {
       badgeColor: "bg-[#1565c0] hover:bg-[#0d47a1]",
       link: "https://www.goeweil.com/en/product-world/",
       image: "https://www.goeweil.com/fileadmin/user_upload/Bilder/Downloads/Logo/logo_BG-Blue_RGB_goeweil-bnl.jpg",
-      equipmentImage: "https://images.unsplash.com/photo-1595939955925-20fdb5e92a31?w=800&q=80"
+      equipmentImage: goweilEquipment
     },
     {
       name: "STP",
@@ -69,7 +80,7 @@ const BrandGrid = () => {
       badgeColor: "bg-[#c62828] hover:bg-[#b71c1c]",
       link: "https://www.sip.si/",
       image: "https://www.zonna.nl/wp-content/uploads/2017/03/SIP-logo-e1489741482827.png",
-      equipmentImage: "https://images.unsplash.com/photo-1523348837708-15d4a09cfac2?w=800&q=80"
+      equipmentImage: stpEquipment
     },
     {
       name: "Tehnos",
@@ -77,7 +88,7 @@ const BrandGrid = () => {
       badgeColor: "bg-[#212121] hover:bg-[#000000]",
       link: "https://www.tehnos.si/en",
       image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQWL-JL3VMtKuIx7oyUyZRznvzZ-TCcxbhQUQ&s",
-      equipmentImage: "https://images.unsplash.com/photo-1589395937772-5cca7b9e1a7e?w=800&q=80"
+      equipmentImage: tehnosEquipment
     },
     {
       name: "Tuchel",
@@ -85,7 +96,7 @@ const BrandGrid = () => {
       badgeColor: "bg-[#1565c0] hover:bg-[#0d47a1]",
       link: "https://www.tuchel.com/en/company/philosophie",
       image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRuOXtF0yhALfQxeXN9rlv2qQ6PaxcxrUaVUw&s",
-      equipmentImage: "https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?w=800&q=80"
+      equipmentImage: tuchelEquipment
     },
     {
       name: "McConnel",
@@ -93,7 +104,7 @@ const BrandGrid = () => {
       badgeColor: "bg-[#212121] hover:bg-[#000000]",
       link: "https://www.mcconnel.com/",
       image: "https://cdn.prod.website-files.com/675027751293b80b8adb9f0d/6760528d7623048bcd55099a_McConnel_logo_large.jpg",
-      equipmentImage: "https://images.unsplash.com/photo-1473090928189-364b2c4e1f05?w=800&q=80"
+      equipmentImage: mcconnelEquipment
     },
     {
       name: "Murska",
@@ -101,7 +112,7 @@ const BrandGrid = () => {
       badgeColor: "bg-[#f9a825] hover:bg-[#f57f17]",
       link: "https://murska.fi/en/",
       image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQzJJ5_qqJX_2ppWvElm0qHWvyN2roZqkqltg&s",
-      equipmentImage: "https://images.unsplash.com/photo-1586771107445-d3ca888129ff?w=800&q=80"
+      equipmentImage: murskaEquipment
     }
   ];
 
