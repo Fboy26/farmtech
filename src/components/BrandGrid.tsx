@@ -1,17 +1,6 @@
 import React from "react";
 import { Card } from "@/components/ui/card";
 import { useLanguage } from "@/contexts/LanguageContext";
-import schafferEquipment from "@/assets/compact-loader-nav.jpg";
-import strautmannEquipment from "@/assets/cereal-equipment.jpg";
-import teagleEquipment from "@/assets/hay-equipment.jpg";
-import kotteEquipment from "@/assets/construction-equipment.jpg";
-import chiodiEquipment from "@/assets/multiuse-loader.jpg";
-import goweilEquipment from "@/assets/equipment-showcase.jpg";
-import stpEquipment from "@/assets/farmtech-background.jpg";
-import tehnosEquipment from "@/assets/services-maintenance.jpg";
-import tuchelEquipment from "@/assets/wheel-loader-nav.jpg";
-import mcconnelEquipment from "@/assets/hero-farming-equipment.jpg";
-import murskaEquipment from "@/assets/telescopic-loader-nav.jpg";
 
 interface Brand {
   name: string;
@@ -32,7 +21,7 @@ const BrandGrid = () => {
       badgeColor: "bg-[#c62828] hover:bg-[#b71c1c]",
       link: "https://www.schaeffer.de/",
       image: "https://di9mr54a05a64.cloudfront.net/api-dlgservice.expoplatform.com/image/MTcxNTYxODI0MjY2NDI0MWMyZWUyOTI=.png",
-      equipmentImage: schafferEquipment,
+      equipmentImage: "https://di9mr54a05a64.cloudfront.net/api-dlgservice.expoplatform.com/image/MTcxNTYxODI0MjY2NDI0MWMyZWUyOTI=.png",
     },
     {
       name: "Strautmann",
@@ -40,7 +29,7 @@ const BrandGrid = () => {
       badgeColor: "bg-[#2e7d32] hover:bg-[#1b5e20]",
       link: "https://strautmann.com/",
       image: "https://www.strautmann.com/sites/default/files/styles/16_9/public/2021-12/logo_strautmann_-_strautmann_gelb_-_gruen_8_5_2.jpg?itok=kkb70yXK",
-      equipmentImage: strautmannEquipment
+      equipmentImage: "https://www.strautmann.com/sites/default/files/styles/16_9/public/2021-12/logo_strautmann_-_strautmann_gelb_-_gruen_8_5_2.jpg?itok=kkb70yXK"
     },
     {
       name: "Teagle",
@@ -48,7 +37,7 @@ const BrandGrid = () => {
       badgeColor: "bg-[#c62828] hover:bg-[#b71c1c]",
       link: "https://www.teagle.co.uk/en-us",
       image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRXQ9tcB-OQuOtbjIx9WbWXpEqmSgcRAOvJrQ&s",
-      equipmentImage: teagleEquipment
+      equipmentImage: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRXQ9tcB-OQuOtbjIx9WbWXpEqmSgcRAOvJrQ&s"
     },
     {
       name: "Kotte Garant",
@@ -56,7 +45,7 @@ const BrandGrid = () => {
       badgeColor: "bg-[#1565c0] hover:bg-[#0d47a1]",
       link: "https://www.garant-kotte.de/",
       image: "https://www.continentalsoiltechnology.com/wp-content/uploads/2015/03/Logo_garant_CMYK.gif",
-      equipmentImage: kotteEquipment
+      equipmentImage: "https://www.continentalsoiltechnology.com/wp-content/uploads/2015/03/Logo_garant_CMYK.gif"
     },
     {
       name: "Chiodi",
@@ -64,7 +53,7 @@ const BrandGrid = () => {
       badgeColor: "bg-[#212121] hover:bg-[#000000]",
       link: "https://chioda-italy.com/",
       image: "https://chioda-italy.com/wp-content/uploads/2023/10/chioda-italy-logo-new.png",
-      equipmentImage: chiodiEquipment
+      equipmentImage: "https://chioda-italy.com/wp-content/uploads/2023/10/chioda-italy-logo-new.png"
     },
     {
       name: "Goweil",
@@ -72,7 +61,7 @@ const BrandGrid = () => {
       badgeColor: "bg-[#1565c0] hover:bg-[#0d47a1]",
       link: "https://www.goeweil.com/en/product-world/",
       image: "https://www.goeweil.com/fileadmin/user_upload/Bilder/Downloads/Logo/logo_BG-Blue_RGB_goeweil-bnl.jpg",
-      equipmentImage: goweilEquipment
+      equipmentImage: "https://www.goeweil.com/fileadmin/user_upload/Bilder/Downloads/Logo/logo_BG-Blue_RGB_goeweil-bnl.jpg"
     },
     {
       name: "STP",
@@ -80,7 +69,7 @@ const BrandGrid = () => {
       badgeColor: "bg-[#c62828] hover:bg-[#b71c1c]",
       link: "https://www.sip.si/",
       image: "https://www.zonna.nl/wp-content/uploads/2017/03/SIP-logo-e1489741482827.png",
-      equipmentImage: stpEquipment
+      equipmentImage: "https://www.zonna.nl/wp-content/uploads/2017/03/SIP-logo-e1489741482827.png"
     },
     {
       name: "Tehnos",
@@ -88,7 +77,7 @@ const BrandGrid = () => {
       badgeColor: "bg-[#212121] hover:bg-[#000000]",
       link: "https://www.tehnos.si/en",
       image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQWL-JL3VMtKuIx7oyUyZRznvzZ-TCcxbhQUQ&s",
-      equipmentImage: tehnosEquipment
+      equipmentImage: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQWL-JL3VMtKuIx7oyUyZRznvzZ-TCcxbhQUQ&s"
     },
     {
       name: "Tuchel",
@@ -96,7 +85,7 @@ const BrandGrid = () => {
       badgeColor: "bg-[#1565c0] hover:bg-[#0d47a1]",
       link: "https://www.tuchel.com/en/company/philosophie",
       image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRuOXtF0yhALfQxeXN9rlv2qQ6PaxcxrUaVUw&s",
-      equipmentImage: tuchelEquipment
+      equipmentImage: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRuOXtF0yhALfQxeXN9rlv2qQ6PaxcxrUaVUw&s"
     },
     {
       name: "McConnel",
@@ -104,7 +93,7 @@ const BrandGrid = () => {
       badgeColor: "bg-[#212121] hover:bg-[#000000]",
       link: "https://www.mcconnel.com/",
       image: "https://cdn.prod.website-files.com/675027751293b80b8adb9f0d/6760528d7623048bcd55099a_McConnel_logo_large.jpg",
-      equipmentImage: mcconnelEquipment
+      equipmentImage: "https://cdn.prod.website-files.com/675027751293b80b8adb9f0d/6760528d7623048bcd55099a_McConnel_logo_large.jpg"
     },
     {
       name: "Murska",
@@ -112,7 +101,7 @@ const BrandGrid = () => {
       badgeColor: "bg-[#f9a825] hover:bg-[#f57f17]",
       link: "https://murska.fi/en/",
       image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQzJJ5_qqJX_2ppWvElm0qHWvyN2roZqkqltg&s",
-      equipmentImage: murskaEquipment
+      equipmentImage: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQzJJ5_qqJX_2ppWvElm0qHWvyN2roZqkqltg&s"
     }
   ];
 
@@ -136,21 +125,13 @@ const BrandGrid = () => {
               className="block"
             >
             <Card 
-                className="relative p-0 text-center hover:shadow-lg transition-all duration-300 hover:-translate-y-1 h-64 flex flex-col items-center justify-center overflow-hidden bg-cover bg-center bg-no-repeat"
+                className={`relative p-0 text-center hover:shadow-lg transition-all duration-300 hover:-translate-y-1 h-64 flex flex-col items-center justify-center overflow-hidden ${
+                  ['Goweil', 'STP', 'Kotte Garant'].includes(brand.name) 
+                    ? 'bg-contain bg-white dark:bg-white' 
+                    : 'bg-cover'
+                } bg-center bg-no-repeat`}
                 style={{ backgroundImage: `url(${brand.equipmentImage})` }}
               >
-                <div className="absolute inset-0 bg-gradient-to-b from-black/20 to-black/40"></div>
-                <div className="absolute top-4 right-4 w-32 h-20 bg-white/95 rounded-lg p-2 flex items-center justify-center shadow-lg">
-                  <img 
-                    src={brand.image} 
-                    alt={brand.name}
-                    className={`${
-                      ['Goweil', 'STP', 'Kotte Garant'].includes(brand.name) 
-                        ? 'w-full h-full object-contain' 
-                        : 'w-full h-full object-contain'
-                    }`}
-                  />
-                </div>
                 <div className="absolute bottom-4 left-4 z-10">
                   <button className={`${brand.badgeColor} text-white px-6 py-2 rounded font-bold text-sm uppercase shadow-lg transition-colors`}>
                     {brand.name}
