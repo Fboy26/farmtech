@@ -129,11 +129,11 @@ const BrandGrid = () => {
                 style={{ backgroundImage: `url(${brand.equipmentImage})` }}
               >
                 {/* Brand Logo in top-right corner */}
-                <div className="absolute top-4 right-4 z-10 w-20 h-20 bg-white/90 backdrop-blur-sm rounded-lg p-2 shadow-lg flex items-center justify-center">
+                <div className="absolute top-4 right-4 z-10 w-20 h-20 p-2 flex items-center justify-center">
                   <img 
                     src={brand.image} 
                     alt={brand.name}
-                    className="w-full h-full object-contain"
+                    className="w-full h-full object-contain drop-shadow-lg"
                   />
                 </div>
                 
