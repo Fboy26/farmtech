@@ -5,6 +5,8 @@ import mcconnelLogo from "@/assets/mcconnel-logo.png";
 import tehnosLogo from "@/assets/tehnos-logo.png";
 import murskaLogo from "@/assets/murska-logo.png";
 import teagleLogo from "@/assets/teagle-logo.png";
+import strautmannEquipment from "@/assets/strautmann-equipment.png";
+import sipEquipment from "@/assets/sip-equipment.png";
 
 interface Brand {
   name: string;
@@ -33,7 +35,7 @@ const BrandGrid = () => {
       badgeColor: "bg-[#2e7d32] hover:bg-[#1b5e20]",
       link: "https://strautmann.com/",
       image: "https://www.strautmann.com/sites/default/files/styles/16_9/public/2021-12/logo_strautmann_-_strautmann_gelb_-_gruen_8_5_2.jpg?itok=kkb70yXK",
-      equipmentImage: "https://farmtech.ro/promotion/offerta/Strautmann.webp"
+      equipmentImage: strautmannEquipment
     },
     {
       name: "Teagle",
@@ -68,12 +70,12 @@ const BrandGrid = () => {
       equipmentImage: "https://farmtech.ro/promotion/offerta/Goweil.webp"
     },
     {
-      name: "STP",
+      name: "SIP",
       category: t('brands.stp'),
       badgeColor: "bg-[#c62828] hover:bg-[#b71c1c]",
       link: "https://www.sip.si/",
       image: "https://www.zonna.nl/wp-content/uploads/2017/03/SIP-logo-e1489741482827.png",
-      equipmentImage: "https://farmtech.ro/promotion/offerta/SIP.webp"
+      equipmentImage: sipEquipment
     },
     {
       name: "Tehnos",
