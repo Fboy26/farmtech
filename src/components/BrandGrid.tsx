@@ -7,6 +7,7 @@ import murskaLogo from "@/assets/murska-logo.png";
 import teagleLogo from "@/assets/teagle-logo.png";
 import strautmannEquipment from "@/assets/strautmann-equipment.png";
 import sipEquipment from "@/assets/sip-equipment.png";
+import tehnosEquipment from "@/assets/tehnos-equipment.png";
 
 interface Brand {
   name: string;
@@ -83,7 +84,7 @@ const BrandGrid = () => {
       badgeColor: "bg-[#212121] hover:bg-[#000000]",
       link: "https://www.tehnos.si/en",
       image: tehnosLogo,
-      equipmentImage: "https://farmtech.ro/promotion/offerta/Tehnos.webp"
+      equipmentImage: tehnosEquipment
     },
     {
       name: "Tuchel",
