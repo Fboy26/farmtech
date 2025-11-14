@@ -1,6 +1,10 @@
 import React from "react";
 import { Card } from "@/components/ui/card";
 import { useLanguage } from "@/contexts/LanguageContext";
+import mcconnelLogo from "@/assets/mcconnel-logo.png";
+import tehnosLogo from "@/assets/tehnos-logo.png";
+import murskaLogo from "@/assets/murska-logo.png";
+import teagleLogo from "@/assets/teagle-logo.png";
 
 interface Brand {
   name: string;
@@ -36,7 +40,7 @@ const BrandGrid = () => {
       category: t('brands.teagle'),
       badgeColor: "bg-[#c62828] hover:bg-[#b71c1c]",
       link: "https://www.teagle.co.uk/en-us",
-      image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRXQ9tcB-OQuOtbjIx9WbWXpEqmSgcRAOvJrQ&s",
+      image: teagleLogo,
       equipmentImage: "https://farmtech.ro/promotion/offerta/Teagle.webp"
     },
     {
@@ -76,7 +80,7 @@ const BrandGrid = () => {
       category: t('brands.tehnos'),
       badgeColor: "bg-[#212121] hover:bg-[#000000]",
       link: "https://www.tehnos.si/en",
-      image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQWL-JL3VMtKuIx7oyUyZRznvzZ-TCcxbhQUQ&s",
+      image: tehnosLogo,
       equipmentImage: "https://farmtech.ro/promotion/offerta/Tehnos.webp"
     },
     {
@@ -92,7 +96,7 @@ const BrandGrid = () => {
       category: t('brands.mcconnel'),
       badgeColor: "bg-[#212121] hover:bg-[#000000]",
       link: "https://www.mcconnel.com/",
-      image: "https://cdn.prod.website-files.com/675027751293b80b8adb9f0d/6760528d7623048bcd55099a_McConnel_logo_large.jpg",
+      image: mcconnelLogo,
       equipmentImage: "https://farmtech.ro/promotion/offerta/McConnel.webp"
     },
     {
@@ -100,7 +104,7 @@ const BrandGrid = () => {
       category: t('brands.murska'),
       badgeColor: "bg-[#f9a825] hover:bg-[#f57f17]",
       link: "https://murska.fi/en/",
-      image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQzJJ5_qqJX_2ppWvElm0qHWvyN2roZqkqltg&s",
+      image: murskaLogo,
       equipmentImage: "https://farmtech.ro/promotion/offerta/Murska.webp"
     }
   ];
