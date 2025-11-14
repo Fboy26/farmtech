@@ -33,7 +33,7 @@ const BrandGrid = () => {
     {
       name: "Strautmann",
       category: t('brands.strautmann'),
-      badgeColor: "bg-[#2e7d32] hover:bg-[#1b5e20]",
+      badgeColor: "bg-[#c62828] hover:bg-[#b71c1c]",
       link: "https://strautmann.com/",
       image: "https://www.strautmann.com/sites/default/files/styles/16_9/public/2021-12/logo_strautmann_-_strautmann_gelb_-_gruen_8_5_2.jpg?itok=kkb70yXK",
       equipmentImage: strautmannEquipment
@@ -49,7 +49,7 @@ const BrandGrid = () => {
     {
       name: "Kotte Garant",
       category: t('brands.kotte'),
-      badgeColor: "bg-[#1565c0] hover:bg-[#0d47a1]",
+      badgeColor: "bg-[#c62828] hover:bg-[#b71c1c]",
       link: "https://www.garant-kotte.de/",
       image: "https://www.continentalsoiltechnology.com/wp-content/uploads/2015/03/Logo_garant_CMYK.gif",
       equipmentImage: "https://farmtech.ro/promotion/offerta/Garant.webp"
@@ -57,7 +57,7 @@ const BrandGrid = () => {
     {
       name: "Chiodi",
       category: t('brands.chiodi'),
-      badgeColor: "bg-[#212121] hover:bg-[#000000]",
+      badgeColor: "bg-[#c62828] hover:bg-[#b71c1c]",
       link: "https://chioda-italy.com/",
       image: "https://chioda-italy.com/wp-content/uploads/2023/10/chioda-italy-logo-new.png",
       equipmentImage: "https://farmtech.ro/promotion/offerta/Chioda.webp"
@@ -65,7 +65,7 @@ const BrandGrid = () => {
     {
       name: "Goweil",
       category: t('brands.goweil'),
-      badgeColor: "bg-[#1565c0] hover:bg-[#0d47a1]",
+      badgeColor: "bg-[#c62828] hover:bg-[#b71c1c]",
       link: "https://www.goeweil.com/en/product-world/",
       image: "https://www.goeweil.com/fileadmin/user_upload/Bilder/Downloads/Logo/logo_BG-Blue_RGB_goeweil-bnl.jpg",
       equipmentImage: "https://farmtech.ro/promotion/offerta/Goweil.webp"
@@ -81,7 +81,7 @@ const BrandGrid = () => {
     {
       name: "Tehnos",
       category: t('brands.tehnos'),
-      badgeColor: "bg-[#212121] hover:bg-[#000000]",
+      badgeColor: "bg-[#c62828] hover:bg-[#b71c1c]",
       link: "https://www.tehnos.si/en",
       image: tehnosLogo,
       equipmentImage: tehnosEquipment
@@ -89,7 +89,7 @@ const BrandGrid = () => {
     {
       name: "Tuchel",
       category: t('brands.tuchel'),
-      badgeColor: "bg-[#1565c0] hover:bg-[#0d47a1]",
+      badgeColor: "bg-[#c62828] hover:bg-[#b71c1c]",
       link: "https://www.tuchel.com/en/company/philosophie",
       image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRuOXtF0yhALfQxeXN9rlv2qQ6PaxcxrUaVUw&s",
       equipmentImage: "https://farmtech.ro/promotion/offerta/tuchel.webp"
@@ -97,7 +97,7 @@ const BrandGrid = () => {
     {
       name: "McConnel",
       category: t('brands.mcconnel'),
-      badgeColor: "bg-[#212121] hover:bg-[#000000]",
+      badgeColor: "bg-[#c62828] hover:bg-[#b71c1c]",
       link: "https://www.mcconnel.com/",
       image: mcconnelLogo,
       equipmentImage: "https://farmtech.ro/promotion/offerta/McConnel.webp"
@@ -105,7 +105,7 @@ const BrandGrid = () => {
     {
       name: "Murska",
       category: t('brands.murska'),
-      badgeColor: "bg-[#f9a825] hover:bg-[#f57f17]",
+      badgeColor: "bg-[#c62828] hover:bg-[#b71c1c]",
       link: "https://murska.fi/en/",
       image: murskaLogo,
       equipmentImage: "https://farmtech.ro/promotion/offerta/Murska.webp"
